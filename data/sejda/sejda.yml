@@ -1,0 +1,13 @@
+name: "Sejda"
+description: "Sejda is an online and desktop PDF editor for merging, splitting, converting, and editing PDF documents. It offers a freemium model with free daily tasks and paid subscriptions for unlimited usage. The service supports both web and offline desktop use."
+source_url: "https://www.sejda.com/"
+category: "PDF Editors"
+tags:
+  - "freemium"
+  - "online"
+  - "desktop"
+  - "pdf-editor"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sejda.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.sejda.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"

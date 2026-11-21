@@ -1,0 +1,13 @@
+name: "PDFelement"
+description: "PDFelement by Wondershare is a paid PDF editor for desktop and mobile platforms. It enables text editing, conversion, form creation, and OCR for scanned documents. The software is sold through perpetual licenses and subscriptions."
+source_url: "https://pdf.wondershare.com/"
+category: "PDF Editors"
+tags:
+  - "paid"
+  - "desktop"
+  - "pdf-editor"
+  - "ocr"
+  - "form-filling"
+icon_url: "https://icons.duckduckgo.com/ip3/pdf.wondershare.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://pdf.wondershare.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"

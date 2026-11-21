@@ -1,0 +1,13 @@
+name: "PandaDoc"
+description: "PandaDoc is a document automation platform for creating, sending, and e-signing PDF proposals and contracts. It includes a freemium plan with paid tiers for teams and enterprises. The service integrates with CRM and payment systems."
+source_url: "https://www.pandadoc.com/"
+category: "PDF Forms & Signing"
+tags:
+  - "freemium"
+  - "e-signature"
+  - "document-automation"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pandadoc.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.pandadoc.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"

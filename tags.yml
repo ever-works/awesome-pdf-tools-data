@@ -1,0 +1,84 @@
+- id: paid
+  name: "Paid"
+- id: enterprise
+  name: "Enterprise"
+- id: ai-powered
+  name: "AI-Powered"
+- id: pdf-editor
+  name: "PDF Editor"
+- id: e-signature
+  name: "E-signature"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: free
+  name: "Free"
+- id: docker
+  name: "Docker"
+- id: javascript
+  name: "JavaScript"
+- id: pdf-viewer
+  name: "PDF Viewer"
+- id: web
+  name: "Web"
+- id: library
+  name: "Library"
+- id: api
+  name: "API"
+- id: html-to-pdf
+  name: "HTML to PDF"
+- id: cloud
+  name: "Cloud"
+- id: css
+  name: "CSS"
+- id: rest
+  name: "REST"
+- id: sdk
+  name: "SDK"
+- id: mobile
+  name: "Mobile"
+- id: ocr
+  name: "OCR"
+- id: pdf-conversion
+  name: "PDF Conversion"
+- id: freemium
+  name: "Freemium"
+- id: online
+  name: "Online"
+- id: desktop
+  name: "Desktop"
+- id: windows
+  name: "Windows"
+- id: json
+  name: "JSON"
+- id: pdf-generator
+  name: "PDF Generator"
+- id: form-filling
+  name: "Form Filling"
+- id: data-extraction
+  name: "Data Extraction"
+- id: net
+  name: ".NET"
+- id: java
+  name: "Java"
+- id: pdf-parsing
+  name: "PDF Parsing"
+- id: server-side
+  name: "Server-side"
+- id: python
+  name: "Python"
+- id: table-extraction
+  name: "Table Extraction"
+- id: command-line
+  name: "Command Line"
+- id: webkit
+  name: "WebKit"
+- id: node-js
+  name: "Node.js"
+- id: headless-chrome
+  name: "Headless Chrome"
+- id: automation
+  name: "Automation"
+- id: document-automation
+  name: "Document Automation"

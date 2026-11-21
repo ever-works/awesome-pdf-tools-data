@@ -1,0 +1,13 @@
+name: "Smallpdf"
+description: "Smallpdf is an online PDF software suite for compressing, converting, editing, and e-signing PDF documents. It offers a freemium model with free basic tools and paid Pro plans for unlimited use and desktop apps. The platform is cloud-based and GDPR-compliant."
+source_url: "https://smallpdf.com/"
+category: "PDF Editors"
+tags:
+  - "freemium"
+  - "online"
+  - "pdf-editor"
+  - "e-signature"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/smallpdf.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://smallpdf.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"

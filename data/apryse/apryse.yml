@@ -1,0 +1,13 @@
+name: "Apryse"
+description: "Apryse, formerly PDFTron, is a commercial PDF SDK offering document processing, viewing, and conversion across web, mobile, and server environments. It supports features like OCR, redaction, and PDF/A compliance. The product targets enterprise developers with paid licensing."
+source_url: "https://www.apryse.com/"
+category: "PDF APIs & SDKs"
+tags:
+  - "paid"
+  - "enterprise"
+  - "sdk"
+  - "ocr"
+  - "pdf-conversion"
+icon_url: "https://icons.duckduckgo.com/ip3/www.apryse.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.apryse.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"

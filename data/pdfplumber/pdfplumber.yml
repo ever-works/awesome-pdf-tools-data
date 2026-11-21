@@ -1,0 +1,13 @@
+name: "pdfplumber"
+description: "pdfplumber is an open-source Python library for extracting text and tables from PDFs. It builds on PDFMiner and provides tools for inspecting PDF layout and content. The library is free and intended for developers and data analysts."
+source_url: "https://github.com/jsvine/pdfplumber"
+category: "PDF Parsing & Extraction"
+tags:
+  - "open-source"
+  - "python"
+  - "pdf-parsing"
+  - "table-extraction"
+  - "library"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/jsvine/pdfplumber>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 05:48"

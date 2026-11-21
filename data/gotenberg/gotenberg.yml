@@ -1,0 +1,13 @@
+name: "Gotenberg"
+description: "Gotenberg is an open-source API for converting HTML, Markdown, and Office documents to PDF using Docker. It provides a stateless, containerized service for developers needing server-side PDF generation. The project is self-hosted and community-driven."
+source_url: "https://gotenberg.dev/"
+category: "HTML-to-PDF Generation"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "docker"
+  - "html-to-pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/gotenberg.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gotenberg.dev/>\n- Repository: <https://github.com/gotenberg/gotenberg>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 05:48"

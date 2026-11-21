@@ -1,0 +1,13 @@
+name: "Puppeteer"
+description: "Puppeteer is an open-source Node.js library that controls headless Chrome or Chromium. It can generate PDFs from web pages and is widely used for automated testing and server-side rendering. The project is maintained by Google and is free to use."
+source_url: "https://pptr.dev/"
+category: "HTML-to-PDF Generation"
+tags:
+  - "open-source"
+  - "node-js"
+  - "headless-chrome"
+  - "api"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/pptr.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pptr.dev/>\n- Repository: <https://github.com/puppeteer/puppeteer>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-11-21 05:48"

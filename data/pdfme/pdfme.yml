@@ -1,0 +1,13 @@
+name: "pdfme"
+description: "pdfme is an open-source PDF generator that uses JSON templates to create PDF documents programmatically. It is designed for developers who need to generate invoices, reports, and labels from structured data. The project is self-hosted and free to use."
+source_url: "https://pdfme.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "json"
+  - "pdf-generator"
+icon_url: "https://icons.duckduckgo.com/ip3/pdfme.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pdfme.com/>\n- Repository: <https://github.com/pdfme/pdfme>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 05:48"

@@ -1,0 +1,13 @@
+name: "wkhtmltopdf"
+description: "wkhtmltopdf is an open-source command-line tool for converting HTML to PDF using the WebKit rendering engine. It runs on Linux, Windows, and macOS and is commonly used for server-side document generation. The project is free and community-maintained."
+source_url: "https://wkhtmltopdf.org/"
+category: "HTML-to-PDF Generation"
+tags:
+  - "open-source"
+  - "command-line"
+  - "html-to-pdf"
+  - "webkit"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/wkhtmltopdf.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wkhtmltopdf.org/>\n- Repository: <https://github.com/wkhtmltopdf/wkhtmltopdf>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-11-21 05:48"

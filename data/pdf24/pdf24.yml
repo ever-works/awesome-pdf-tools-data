@@ -1,0 +1,13 @@
+name: "PDF24"
+description: "PDF24 is a free PDF toolkit available as an online service and desktop application for Windows. It includes tools for creating, editing, converting, and securing PDFs. The desktop version is free for personal and commercial use."
+source_url: "https://www.pdf24.org/"
+category: "PDF Editors"
+tags:
+  - "free"
+  - "desktop"
+  - "online"
+  - "pdf-editor"
+  - "windows"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pdf24.org.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.pdf24.org/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"

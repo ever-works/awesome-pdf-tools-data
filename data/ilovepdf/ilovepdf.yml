@@ -1,0 +1,13 @@
+name: "iLovePDF"
+description: "iLovePDF is an online PDF editor offering tools to merge, split, compress, convert, and sign PDFs. It provides a freemium model with a free tier and paid premium subscriptions for higher limits and desktop access. The service is browser-based and requires no installation."
+source_url: "https://www.ilovepdf.com/"
+category: "PDF Editors"
+tags:
+  - "freemium"
+  - "online"
+  - "pdf-editor"
+  - "e-signature"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ilovepdf.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.ilovepdf.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"

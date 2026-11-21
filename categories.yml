@@ -1,0 +1,12 @@
+- id: pdf-editors
+  name: "PDF Editors"
+- id: pdf-apis-and-sdks
+  name: "PDF APIs & SDKs"
+- id: html-to-pdf-generation
+  name: "HTML-to-PDF Generation"
+- id: pdf-parsing-and-extraction
+  name: "PDF Parsing & Extraction"
+- id: open-source-and-self-hosted
+  name: "Open-Source & Self-Hosted"
+- id: pdf-forms-and-signing
+  name: "PDF Forms & Signing"

@@ -1,0 +1,13 @@
+name: "Foxit PDF Editor"
+description: "Foxit PDF Editor is a commercial PDF editing application for Windows, Mac, and mobile devices. It provides features for creating, editing, converting, and signing PDFs with enterprise deployment options. Licensing is paid with volume discounts available."
+source_url: "https://www.foxit.com/pdf-editor"
+category: "PDF Editors"
+tags:
+  - "paid"
+  - "desktop"
+  - "pdf-editor"
+  - "e-signature"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.foxit.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.foxit.com/pdf-editor>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 05:48"
