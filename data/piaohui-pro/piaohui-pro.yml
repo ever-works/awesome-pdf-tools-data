@@ -1,0 +1,13 @@
+name: "Piaohui Pro"
+description: "Piaohui Pro (票汇 Pro) is an open-source browser tool that batch-parses Chinese electronic invoices in PDF, OFD and XML format, flags duplicates by invoice number, exports the results to an Excel workbook and lays invoices out two or four to an A4 page for printing. Files are processed locally in the browser. MIT licensed."
+source_url: "https://zidliu11-ops.github.io/piaohui/"
+category: "PDF Parsing & Extraction"
+tags:
+  - "open-source"
+  - "free"
+  - "web"
+  - "javascript"
+  - "data-extraction"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nFree. Open Source.\n\n## Links\n\n- Website: <https://zidliu11-ops.github.io/piaohui/>\n- Repository: <https://github.com/zidliu11-ops/piaohui>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:40"
