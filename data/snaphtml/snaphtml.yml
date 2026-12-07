@@ -1,0 +1,12 @@
+name: "SnapHTML"
+description: "SnapHTML is an online HTML-to-PDF converter that renders raw HTML, an uploaded HTML file or a public web page URL to PDF, PNG or JPG, with paper size, header, footer and logo options. The converter is free after sign-in; API access is arranged on request."
+source_url: "https://snaphtml.one/"
+category: "HTML-to-PDF Generation"
+tags:
+  - "html-to-pdf"
+  - "online"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/snaphtml.one.ico"
+markdown: "## Pricing\n\nFree converter for signed-in users. API and volume access on request.\n\n## Links\n\n- Website: <https://snaphtml.one/>\n- HTML invoice to PDF example: <https://snaphtml.one/invoice-html-to-pdf>\n- Pricing: <https://snaphtml.one/pricing>\n"
+updated_at: "2026-12-07 17:40"
