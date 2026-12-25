@@ -1,0 +1,13 @@
+name: "GladDoc"
+description: "GladDoc is a free set of PDF tools that run in the browser: edit, merge, split, compress, convert, sign, redact and protect PDFs. Files stay on the device, with no account and no watermark."
+source_url: "https://gladdoc.com/"
+category: "PDF Editors"
+tags:
+  - "free"
+  - "online"
+  - "pdf-editor"
+  - "pdf-conversion"
+  - "e-signature"
+icon_url: "https://icons.duckduckgo.com/ip3/gladdoc.com.ico"
+markdown: "## Overview\n\nGladDoc is a collection of browser-based document tools. The PDF editor changes existing text, adds text, drawings, highlights and images, and other tools merge, split, compress, sign, redact, compare, protect and repair PDFs. It also converts between PDF and Word, Excel, PowerPoint, HTML, Markdown and image formats. Files are processed on the device; it has no text recognition for scanned documents.\n\n## Pricing\n\nFree, with no account, daily limit or watermark.\n\n## Links\n\n- Website: <https://gladdoc.com/>\n- Edit PDF: <https://gladdoc.com/edit-pdf/>\n"
+updated_at: "2026-12-25 08:10"
