@@ -1,0 +1,11 @@
+name: "ReadHandwriting"
+description: "ReadHandwriting turns scanned PDFs and photos of handwritten pages into one editable Word file, with unclear words marked next to the original scan. One page a day is free without an account; a one-time pack of 100 pages costs $9.90."
+source_url: "https://readhandwriting.com/"
+category: "PDF Parsing & Extraction"
+tags:
+  - "freemium"
+  - "ocr"
+  - "online"
+icon_url: "https://img.readhandwriting.com/s_0d3s0y6k5f0r5j/favicon.d26e857071.ico"
+markdown: "## Overview\n\nReadHandwriting converts handwritten pages or scanned PDFs into one editable Word (.docx) or text file. Words it can't read are marked `[unclear]` instead of guessed, and you proofread them next to the scan. A PDF can have up to 100 pages on desktop and 20 on mobile.\n\nPDF pages are split and the Word file is built in the browser. The page images go to a cloud vision model for reading; they are deleted after 24 hours, and the model providers may keep abuse logs for up to 30 days. The terms exclude medical, legal, tax and financial records.\n\n## Pricing\n\nFreemium. One page a day is free without an account, with .docx and .txt export. A pack of 100 page credits costs $9.90 once, doesn't expire and needs a Google or email sign-in.\n\n## Links\n\n- Website: <https://readhandwriting.com/>\n- Pricing: <https://readhandwriting.com/pricing>\n"
+updated_at: "2026-12-25 08:10"
