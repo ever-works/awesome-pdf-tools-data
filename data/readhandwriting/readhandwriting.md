@@ -1,10 +1,12 @@
 ## Overview
 
-ReadHandwriting converts batches of 10–100 handwritten pages or scanned PDFs into one editable Word (.docx) document using local JSZip assembly and side-by-side `[unclear]` proofreading (explicitly marking illegible words rather than inventing guesses). PDF rendering and .docx assembly run locally; OCR uses cloud vision APIs with 24-hour auto-deletion of edge storage (upstream abuse logs may be retained up to 30 days).
+ReadHandwriting converts handwritten pages or scanned PDFs into one editable Word (.docx) or text file. Words it can't read are marked `[unclear]` instead of guessed, and you proofread them next to the scan. A PDF can have up to 100 pages on desktop and 20 on mobile.
+
+PDF pages are split and the Word file is built in the browser. The page images go to a cloud vision model for reading; they are deleted after 24 hours, and the model providers may keep abuse logs for up to 30 days. The terms exclude medical, legal, tax and financial records.
 
 ## Pricing
 
-Freemium / pay-once: 1 free page per day with no signup (includes .docx and .txt export) plus a 3-page interactive demo. Optional $9.90 USD one-time pack for 100 non-expiring page credits (no subscription; +50 bonus pages for first-time buyers through Dec 31, 2026; 14-day unused refund; purchases require Google or verified Email/Password account).
+Freemium. One page a day is free without an account, with .docx and .txt export. A pack of 100 page credits costs $9.90 once, doesn't expire and needs a Google or email sign-in.
 
 ## Links
 
