@@ -1,12 +1,13 @@
 ## Details
 
-TrimGuard KDP is a browser-local PDF preflight checker and lossless interior repair tool for Amazon KDP paperback manuscripts. It inspects 3-side interior bleed (+0.125 in outer width, +0.25 in height, 0 in spine), 5-tier mirrored inside gutters, crop marks, and Live Element Margin bounds, then rebuilds compliant PDFs using lossless Form XObject transforms without rasterizing vector text. All PDF processing stays in the local browser with zero file uploads.
+TrimGuard KDP is a browser-based PDF checker and repair tool for Amazon KDP paperback interiors. It inspects the bleed on three sides, the inside gutters, crop marks and margins, then rebuilds the pages without turning the text into images. PDF processing runs in the browser, with no file upload.
+
+It is an independent tool, not affiliated with Amazon KDP, and the final decision stays with Amazon's own print previewer.
 
 ## Pricing
 
-Free full-book PDF preflight scan and free watermark-free 5-page repaired PDF export (no account required). Optional paid pass unlocks unlimited full-book batch export.
+Freemium. The full-book check and the first 5 repaired pages are free with no signup. Full-book export costs $9.90 once for 3 books or $29 once for unlimited books, with a refund within 14 days if a paid export misses the target dimensions or margins.
 
 ## Links
 
-- Web workbench: <https://trimguard.deepfundai.com/>
-- Independent tool, not affiliated with Amazon KDP.
+- Website: <https://trimguard.deepfundai.com/>
