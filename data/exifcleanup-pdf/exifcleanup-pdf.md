@@ -1,10 +1,12 @@
 ## Details
 
-EXIF Cleanup PDF Metadata Remover inspects and removes hidden PDF metadata — including author, creator, producer, title, subject, timestamps, XMP packets, and AI-tool headers — locally in the browser without uploading documents to a server. It also supports browser-local EXIF, GPS, and C2PA/AI metadata scrubbing for JPEG, PNG, and WebP images.
+EXIF Cleanup PDF Metadata Remover inspects a PDF for author, creator, producer, title, dates and XMP packets, and saves a cleaned copy. Files are processed locally in the browser. The same site has metadata tools for photos and videos.
+
+It works on unsigned, unencrypted PDFs. Removing metadata is not redaction: text, comments, attachments and hidden layers stay in the document.
 
 ## Pricing
 
-Free to use in the browser with no signup or file upload required.
+Free for one file at a time up to 25 MiB, with no signup. A one-time $9.99 upgrade raises the PDF limit to 200 MB.
 
 ## Links
 
