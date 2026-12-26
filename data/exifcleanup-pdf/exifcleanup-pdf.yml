@@ -1,0 +1,12 @@
+name: "EXIF Cleanup PDF Metadata Remover"
+description: "Shows and removes PDF metadata such as author, creator, producer, dates and XMP packets in the browser, without uploading the document. Free for files up to 25 MiB, with no signup."
+source_url: "https://exifcleanup.com/remove-metadata-from-pdf/"
+category: "PDF Editors"
+tags:
+  - "freemium"
+  - "web"
+  - "pdf-editor"
+  - "online"
+icon_url: "https://icons.duckduckgo.com/ip3/exifcleanup.com.ico"
+markdown: "## Details\n\nEXIF Cleanup PDF Metadata Remover inspects a PDF for author, creator, producer, title, dates and XMP packets, and saves a cleaned copy. Files are processed locally in the browser. The same site has metadata tools for photos and videos.\n\nIt works on unsigned, unencrypted PDFs. Removing metadata is not redaction: text, comments, attachments and hidden layers stay in the document.\n\n## Pricing\n\nFree for one file at a time up to 25 MiB, with no signup. A one-time $9.99 upgrade raises the PDF limit to 200 MB.\n\n## Links\n\n- PDF Metadata Remover: <https://exifcleanup.com/remove-metadata-from-pdf/>\n- Website: <https://exifcleanup.com/>\n"
+updated_at: "2026-12-26 08:09"
