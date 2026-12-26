@@ -1,0 +1,12 @@
+name: "MazePDF"
+description: "Browser-based 300 DPI PDF and SVG printable maze generator with Amazon KDP 6x9 and 8.5x11 interior trim sizes, 0.125-inch bleed, binding gutters, and 4-up answer keys. Free single-page export with no signup."
+source_url: "https://mazepdf.com/kdp-maze-book-generator/"
+category: "HTML-to-PDF Generation"
+tags:
+  - "freemium"
+  - "web"
+  - "pdf-generator"
+  - "online"
+icon_url: "https://icons.duckduckgo.com/ip3/mazepdf.com.ico"
+markdown: "## Details\n\nMazePDF is a browser-based printable maze generator and Amazon KDP interior studio. It generates custom square, hexagonal, circular, triangular, heart, star, and 3D mazes with solution keys, live play-testing, 6\"x9\" and 8.5\"x11\" KDP trim sizes, 0.125\" full bleed, alternating 0.625\" binding gutters, and 4-up answer keys, exporting print-ready 300 DPI PDF and SVG files directly in the browser.\n\nIt is an independent tool, not affiliated with Amazon KDP.\n\n## Pricing\n\nFreemium. Core maze generation and single-page 300 DPI PDF/SVG downloads are free with no signup. Full KDP book interior batches and commercial rights packs are available as optional one-time packs.\n\n## Links\n\n- Website: <https://mazepdf.com/>\n- KDP Maze Book Generator: <https://mazepdf.com/kdp-maze-book-generator/>\n"
+updated_at: "2026-12-26 07:35"
