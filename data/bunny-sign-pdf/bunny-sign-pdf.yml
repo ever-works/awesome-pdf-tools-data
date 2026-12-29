@@ -1,0 +1,10 @@
+name: "Bunny Sign PDF"
+description: "Draw a signature and add text to a PDF locally in a browser. Files up to 30 MB."
+source_url: "https://sign.bunnypdf.com/sign-pdf/"
+category: "PDF Forms & Signing"
+tags:
+  - "free"
+  - "web"
+  - "e-signature"
+markdown: "## Overview\n\nBunny Sign PDF lets you place a handwritten signature and text on a PDF in your browser. Open a file, choose the page, draw your signature, then move it onto the signature line. Download the signed copy and reopen it to check the placement.\n\n## Good to know\n\nThe PDF is processed on your device. The file limit is 30 MB. This tool places a visible signature on a document. It does not issue a signing certificate or manage signature requests to other people.\n\n## Pricing\n\nFree to use in the browser without installing the iOS app.\n"
+updated_at: "2026-12-29 08:15"
