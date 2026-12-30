@@ -1,0 +1,13 @@
+name: "DafTipul PDF to Markdown & RAG Extractor"
+description: "Hosted API that converts public PDF URLs or base64 PDFs into Markdown, plain text and token-counted RAG chunks with page numbers, headings, metadata and links. Runs on Apify with MCP and n8n access."
+source_url: "https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor"
+category: "PDF Parsing & Extraction"
+tags:
+  - "pdf-parsing"
+  - "data-extraction"
+  - "api"
+  - "cloud"
+  - "paid"
+icon_url: "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/j0F8aZCP21T3CpPqm-actor-sqamrMQasgm2WmXwm-AAWkKit9S1-actor4-pdf-rag.png"
+markdown: "## Overview\n\n[DafTipul PDF to Markdown & RAG Extractor](https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor) converts public PDF URLs or base64-encoded PDFs into Markdown, plain text and token-counted chunks for retrieval-augmented generation (RAG) pipelines.\n\n## Features\n\n- Markdown output with headings, plus optional plain text and per-page breakdown\n- Token-counted chunks with page numbers and section headings\n- PDF metadata, links and email addresses found in the document\n- Access through the Apify API, remote MCP and importable n8n workflows\n\n## Pricing\n\nPay per result: $3.00 per 1,000 extracted PDFs, with no start fee and no page limit. Failed, empty or non-PDF files are not charged.\n\n## Links\n\n- Run on Apify: <https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor>\n- Documentation, MCP setup and n8n workflows: <https://github.com/omeir831/appify-gtm>\n\nThe tool is hosted on Apify and requires an Apify account. Scanned PDFs without a text layer are not OCR-processed.\n"
+updated_at: "2026-12-29 21:30"
