@@ -1,0 +1,11 @@
+name: "dochost PDF to Markdown"
+description: "Free online converter that turns a PDF with a text layer into Markdown in the browser, without uploading the file. Headings are inferred from font sizes, and the result can be copied, downloaded or published as a link."
+source_url: "https://dochost.io/pdf-to-markdown"
+category: "PDF Parsing & Extraction"
+tags:
+  - "freemium"
+  - "online"
+  - "pdf-conversion"
+icon_url: "https://icons.duckduckgo.com/ip3/dochost.io.ico"
+markdown: "## Overview\n\ndochost PDF to Markdown reads the text of a PDF in the browser tab and returns it as Markdown with headings and paragraphs. The PDF is not uploaded; only Markdown you choose to publish is sent to dochost.\n\nScanned PDFs need OCR first. Images are dropped, complex tables can lose their structure, and files are limited to 20 MB.\n\n## Pricing\n\nConverting is free. Published links last 7 days on the free plan, or 3 days if private, and paid plans keep them.\n\n## Links\n\n- Website: <https://dochost.io/pdf-to-markdown>\n- Pricing: <https://dochost.io/pricing>\n"
+updated_at: "2027-01-01 09:30"
